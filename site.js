@@ -21,7 +21,7 @@ function karar(o){
   var r=el('div','sonuc');r.appendChild(el('p','karar',o.t));r.appendChild(el('p','soz',o.s));
   var u=el('ul','etki');
   ['k','t','c','m','o'].forEach(function(k){var v=o.e[k];if(!v)return;
-    if(k!=='o')S[k]=k==='k'?S.k+v:Math.max(0,Math.min(100,S[k]+v));
+    if(k!=='o')S[k]=k==='k'?Math.round((S.k+v)*10)/10:Math.max(0,Math.min(100,S[k]+v));
     u.appendChild(el('li',v>0?'a':'e',V.g[k]+' '+(v>0?'+':'−')+(k==='k'?para(Math.abs(v)):Math.abs(v))))});
   r.appendChild(u);
   var b=el('button','ileri',V.sonraki);b.type='button';b.onclick=function(){i+1<V.cards.length?ac(i+1,true):son()};
