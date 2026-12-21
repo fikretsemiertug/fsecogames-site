@@ -1,40 +1,102 @@
-<!DOCTYPE html><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>FSECO Games · Başkan Koltuğu</title><meta name="description" content="FSECO Games: Başkan Koltuğu, futbol kulübü başkanlık oyunu. Transfer, bütçe, kongre, taraftar ve seçim.">
-<link rel="icon" href="icon.png"><meta property="og:title" content="Başkan Koltuğu · FSECO Games"><meta property="og:image" content="feature.png">
-<style>
-:root{--bg:#0d1410;--p:#131d17;--l:#22332a;--t:#eef3ef;--m:#9fb3a6;--g:#e7b84a}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--t);font:16px/1.55 -apple-system,Segoe UI,Roboto,Arial,sans-serif}
-a{color:var(--g)}.w{max-width:960px;margin:0 auto;padding:0 20px}
-header{padding:18px 0;border-bottom:1px solid var(--l)}header .w{display:flex;align-items:center;gap:10px}header b{font-size:18px;letter-spacing:.5px}header nav{margin-left:auto;display:flex;gap:18px;font-size:14px}header nav a{color:var(--m);text-decoration:none}
-.hero{padding:44px 0 28px;display:grid;grid-template-columns:1.2fr 1fr;gap:36px;align-items:center}
-.hero img.ic{width:84px;height:84px;border-radius:20px}.hero h1{font-size:42px;line-height:1.1;margin:14px 0 10px}.hero p{color:var(--m);font-size:18px;margin:0 0 22px}
-.btn{display:inline-flex;align-items:center;gap:10px;background:var(--g);color:#1a1406;font-weight:800;text-decoration:none;padding:14px 22px;border-radius:14px}
-.shots{display:flex;gap:12px;justify-content:center}.shots img{width:31%;max-width:170px;border-radius:16px;border:1px solid var(--l)}
-.feat{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;padding:20px 0 50px}.feat div{background:var(--p);border:1px solid var(--l);border-radius:16px;padding:18px}.feat h3{margin:6px 0 4px;font-size:17px}.feat p{margin:0;color:var(--m);font-size:14px}
-footer{border-top:1px solid var(--l);padding:24px 0 40px;color:var(--m);font-size:14px}footer .w{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between}
-@media(max-width:760px){.hero{grid-template-columns:1fr;padding-top:32px}.hero h1{font-size:32px}.feat{grid-template-columns:1fr}}
-.badge img{height:64px;display:block;margin-left:-8px}
-.feats{display:grid;grid-template-columns:repeat(5,1fr);gap:14px;padding:10px 0 40px}.row{background:var(--p);border:1px solid var(--l);border-radius:16px;padding:12px;margin:0}.row img{width:100%;border-radius:12px;border:1px solid var(--l);aspect-ratio:9/12;object-fit:cover;object-position:top}.row .em{display:none}.row h3{font-size:16px;margin:10px 0 4px}.row p{color:var(--m);margin:0;font-size:13.5px;line-height:1.45}
-.faq{padding:10px 0 50px}.faq .g{display:grid;grid-template-columns:1fr 1fr;gap:0 14px}.faq h2{font-size:26px}.faq details{background:var(--p);border:1px solid var(--l);border-radius:14px;padding:14px 18px;margin:10px 0}.faq summary{cursor:pointer;font-weight:700}.faq p{color:var(--m);margin:8px 0 0}
-.legal{font-size:12px;opacity:.7;width:100%}
-@media(max-width:900px){.feats{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;padding-bottom:16px}.row{flex:0 0 70%;scroll-snap-align:start}.faq .g{grid-template-columns:1fr}}.row,.shots img{cursor:zoom-in}.row:hover{border-color:#e7b53c80}#lb{position:fixed;inset:0;background:#000d;display:none;align-items:center;justify-content:center;z-index:99;padding:16px}#lb.on{display:flex}#lb .bx{background:var(--p);border:1px solid var(--l);border-radius:18px;max-width:440px;width:100%;max-height:94vh;overflow:auto;padding:14px;position:relative}#lb img{width:100%;max-height:68vh;object-fit:contain;border-radius:12px;display:block}#lb h3{margin:12px 2px 4px}#lb p{color:var(--m);margin:0 2px 4px;line-height:1.5}#lb .x{position:absolute;top:8px;right:8px;width:36px;height:36px;border-radius:50%;border:0;background:#000a;color:#fff;font-size:20px;cursor:pointer}#lb .nv{display:flex;justify-content:space-between;margin-top:10px}#lb .nv button{background:none;border:1px solid var(--l);color:inherit;border-radius:10px;padding:8px 14px;cursor:pointer}</style></head><body>
-<header><div class="w"><img src="icon.png" width="32" height="32" style="border-radius:8px" alt=""><b>FSECO Games</b><nav><a href="#oyun">Oyun</a><a href="#sss">SSS</a><a href="gizlilik.html">Gizlilik</a><a href="mailto:contact.fseco@gmail.com">İletişim</a></nav></div></header>
-<main class="w">
-<section class="hero" id="oyun"><div><img class="ic" src="icon.png" alt="Başkan Koltuğu simgesi">
-<h1>Başkan Koltuğu</h1><p>Koltuk artık senin. Ama ne kadar oturacağın, vereceğin kararlara bağlı. Transfer, bütçe, kongre, taraftar ve seçim: kulübü sen yönet.</p>
-<a class="badge" href="https://play.google.com/store/apps/details?id=com.fseco.baskankoltugu&pcampaignid=web_share"><img alt="Google Play'den alın" src="https://play.google.com/intl/en_us/badges/static/images/badges/tr_badge_web_generic.png" onerror="if(!this.dataset.t){this.dataset.t=1;this.src='https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png'}else{this.parentNode.outerHTML='<a class=&quot;btn&quot; href=&quot;https://play.google.com/store/apps/details?id=com.fseco.baskankoltugu&quot;>▶ Google Play’den indir</a>'}"></a></div>
-<div class="shots"><img src="ekran1.png" alt="Ofis ekranı"><img src="ekran3.png" alt="Kadro ekranı"><img src="ekran6.png" alt="Maç ekranı"></div></section>
-<section class="feats" id="ozellikler"><div class="row"><img src="ekran3.png" alt="Kadro ekranı" loading="lazy"><div><div class="em">⚽</div><h3>Kulübü yönet</h3><p>Transfer döneminde pazarlık yap, maaşı ve imza parasını imzada belirle. Serbest oyuncuları kap, gençleri altyapıdan çıkar ya da kiraya gönder.</p></div></div><div class="row"><img src="ekran5.png" alt="Finans ekranı" loading="lazy"><div><div class="em">💰</div><h3>Kasayı ayakta tut</h3><p>Sponsor ihaleleri, bilet fiyatları, banka kredileri ve taksitli transferler. Maaşlar her ayın 1'inde ödenir; kasa boşalırsa kayyum kapıda.</p></div></div><div class="row"><img src="ekran2.png" alt="Puan durumu" loading="lazy"><div><div class="em">🏆</div><h3>Ligde iddialı ol</h3><p>Hocan taktiği kurar, sen kadroyu. Puan tablosunda rakipleri izle, kulüp profillerine gir, derbi haftasının gerilimini yaşa.</p></div></div><div class="row"><img src="ekran1.png" alt="Ofis ekranı" loading="lazy"><div><div class="em">🏛️</div><h3>Koltuğunu koru</h3><p>Yönetim kurulu, kongre grupları ve taraftar tribünleri. Krizlerde karar ver, seçim zamanı rakip adaya karşı kampanya yap.</p></div></div><div class="row"><img src="ekran4.png" alt="Oyuncu kartı" loading="lazy"><div><div class="em">🌟</div><h3>Oyuncularını tanı</h3><p>Her oyuncunun kişiliği, formu, sözleşmesi ve geçmişi var. Kaptanını seç, yıldızını elinde tut.</p></div></div></section><section class="faq" id="sss"><h2>Sık sorulan sorular</h2><div class="g"><details><summary>Oyun ücretsiz mi?</summary><p>Evet, Başkan Koltuğu ücretsiz.</p></details><details><summary>İnternet gerekiyor mu?</summary><p>Hayır. Oyun internet bağlantısı olmadan oynanabilir.</p></details><details><summary>Kayıtlarım nerede tutuluyor?</summary><p>Kariyerin yalnızca telefonunda saklanır. Menüdeki “Kariyeri dosyaya aktar” ile yedek alabilirsin.</p></details><details><summary>Taktiği ben mi kuruyorum?</summary><p>Hayır, sen başkansın. Taktiği teknik direktör belirler; sen kasayı, kadroyu, yönetimi ve taraftarı yönetirsin.</p></details><details><summary>iPhone sürümü gelecek mi?</summary><p>Şu an yalnızca Android’de. iOS sürümü planlarımız arasında.</p></details><details><summary>Hata buldum, nereye yazayım?</summary><p>contact.fseco@gmail.com adresine yazabilirsin. Ekran görüntüsü eklersen çok sevinir, hızla düzeltiriz.</p></details></div></section></main>
-<footer><div class="w"><span>© 2026 FSECO Games</span><span><a href="gizlilik.html">Gizlilik politikası</a> · <a href="mailto:contact.fseco@gmail.com">contact.fseco@gmail.com</a> · <a href="https://instagram.com/fsecogames" target="_blank" rel="noopener">Instagram @fsecogames</a></span><span class="legal">Google Play ve Google Play logosu, Google LLC'nin ticari markalarıdır.</span></div></footer>
-<div id="lb" onclick="if(event.target===this)lbX()"><div class="bx"><button class="x" onclick="lbX()" aria-label="Kapat">×</button><img id="lbi" alt=""><h3 id="lbh"></h3><p id="lbp"></p><div class="nv"><button onclick="lbM(-1)">‹ Önceki</button><button onclick="lbM(1)">Sonraki ›</button></div></div></div>
-<script>
-var L=[].slice.call(document.querySelectorAll('.row')).map(function(r){return{s:r.querySelector('img').src,h:r.querySelector('h3').textContent,p:r.querySelector('p').textContent}}),I=0;
-function lbS(i){I=(i+L.length)%L.length;var d=L[I];lbi.src=d.s;lbh.textContent=d.h;lbp.textContent=d.p;lb.classList.add('on');document.body.style.overflow='hidden'}
-function lbX(){lb.classList.remove('on');document.body.style.overflow=''}
-function lbM(k){lbS(I+k)}
-document.querySelectorAll('.row').forEach(function(r,i){r.onclick=function(){lbS(i)}});
-document.querySelectorAll('.shots img').forEach(function(m){m.onclick=function(){for(var i=0;i<L.length;i++)if(L[i].s===m.src)return lbS(i);L.push({s:m.src,h:m.alt,p:''});lbS(L.length-1)}});
-document.addEventListener('keydown',function(e){if(!lb.classList.contains('on'))return;if(e.key==='Escape')lbX();if(e.key==='ArrowRight')lbM(1);if(e.key==='ArrowLeft')lbM(-1)});
-var tx=0;lb.addEventListener('touchstart',function(e){tx=e.touches[0].clientX},{passive:true});lb.addEventListener('touchend',function(e){var d=e.changedTouches[0].clientX-tx;if(Math.abs(d)>50)lbM(d<0?1:-1)});
-</script>
-</body></html>
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<script>try{var d=localStorage.getItem('dil');if(!/bot|crawl|spider|preview|facebookexternalhit/i.test(navigator.userAgent)&&(d?d==='en':!/^tr/i.test(navigator.language||'tr')))location.replace('en.html'+location.hash)}catch(e){}</script>
+<title>Başkan Koltuğu: futbol kulübü başkanlık oyunu</title>
+<meta name="description" content="Futbol kulübünün başkanı ol. Kasayı, kadroyu, kongreyi ve taraftarı yönet. Android için ücretsiz, internetsiz oynanır.">
+<meta name="theme-color" content="#07140d">
+<link rel="canonical" href="https://fsecogames.com/">
+<link rel="alternate" hreflang="tr" href="https://fsecogames.com/">
+<link rel="alternate" hreflang="en" href="https://fsecogames.com/en.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="FSECO Games">
+<meta property="og:title" content="Başkan Koltuğu: futbol kulübü başkanlık oyunu">
+<meta property="og:description" content="Futbol kulübünün başkanı ol. Kasayı, kadroyu, kongreyi ve taraftarı yönet. Android için ücretsiz, internetsiz oynanır.">
+<meta property="og:url" content="https://fsecogames.com/">
+<meta property="og:image" content="https://fsecogames.com/kapak-tr.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="icon.png"><link rel="apple-touch-icon" href="icon.png">
+<link rel="preload" href="font/anton.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<header class="ust"><div class="ic">
+<a class="marka" href="index.html"><img src="icon.png" alt="" width="42" height="42">Başkan Koltuğu</a>
+<nav><a href="#oyun">Oyun</a><a href="#sss">Sorular</a></nav>
+<div class="dil" role="group" aria-label="Dil"><span aria-current="true">TR</span><a href="en.html" data-dil="en" hreflang="en" lang="en">EN</a></div>
+</div></header>
+<main>
+<section class="giris">
+<svg class="sahne" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+<defs><linearGradient id="gok" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#050d12"/><stop offset=".62" stop-color="#0c2620"/><stop offset="1" stop-color="#0f3322"/></linearGradient>
+<radialGradient id="isik"><stop offset="0" stop-color="#ffeeb4" stop-opacity=".42"/><stop offset=".35" stop-color="#ffe7a0" stop-opacity=".13"/><stop offset="1" stop-color="#ffe7a0" stop-opacity="0"/></radialGradient>
+<pattern id="kalabalik" width="26" height="18" patternUnits="userSpaceOnUse"><g fill="#f3ead2"><circle cx="4" cy="5" r="1.9" opacity=".34"/><circle cx="13" cy="4" r="1.9" opacity=".14"/><circle cx="21" cy="6" r="1.9" opacity=".24"/><circle cx="8" cy="13" r="1.9" opacity=".2"/><circle cx="17" cy="14" r="1.9" fill="#f2c14e" opacity=".5"/><circle cx="25" cy="13" r="1.9" opacity=".12"/></g></pattern>
+<linearGradient id="cimen" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1c6b3c"/><stop offset="1" stop-color="#0d3a20"/></linearGradient>
+<linearGradient id="alt" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#07140d" stop-opacity="0"/><stop offset=".94" stop-color="#07140d"/></linearGradient>
+<linearGradient id="sol" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#07140d" stop-opacity=".78"/><stop offset=".6" stop-color="#07140d" stop-opacity=".1"/></linearGradient></defs>
+<rect width="1440" height="900" fill="url(#gok)"/>
+<g class="kule"><ellipse cx="58" cy="278.0" rx="344.0" ry="240.0" fill="url(#isik)"/><path d="M54.0 302.0L50.8 640h14.4L62.0 302.0z" fill="#0b1b12"/><rect x="-2.8000000000000043" y="254.0" width="121.60000000000001" height="51.2" rx="5" fill="#14271b"/><rect x="5" y="262" width="21" height="14" rx="3" fill="#fff6d2"/><rect x="5" y="283" width="21" height="14" rx="3" fill="#fff6d2"/><rect x="32" y="262" width="21" height="14" rx="3" fill="#fff6d2"/><rect x="32" y="283" width="21" height="14" rx="3" fill="#fff6d2"/><rect x="60" y="262" width="21" height="14" rx="3" fill="#fff6d2"/><rect x="60" y="283" width="21" height="14" rx="3" fill="#fff6d2"/><rect x="87" y="262" width="21" height="14" rx="3" fill="#fff6d2"/><rect x="87" y="283" width="21" height="14" rx="3" fill="#fff6d2"/></g><g class="kule"><ellipse cx="1382" cy="278.0" rx="344.0" ry="240.0" fill="url(#isik)"/><path d="M1378.0 302.0L1374.8 640h14.4L1386.0 302.0z" fill="#0b1b12"/><rect x="1321.2" y="254.0" width="121.60000000000001" height="51.2" rx="5" fill="#14271b"/><rect x="1329" y="262" width="21" height="14" rx="3" fill="#fff6d2"/><rect x="1329" y="283" width="21" height="14" rx="3" fill="#fff6d2"/><rect x="1356" y="262" width="21" height="14" rx="3" fill="#fff6d2"/><rect x="1356" y="283" width="21" height="14" rx="3" fill="#fff6d2"/><rect x="1384" y="262" width="21" height="14" rx="3" fill="#fff6d2"/><rect x="1384" y="283" width="21" height="14" rx="3" fill="#fff6d2"/><rect x="1411" y="262" width="21" height="14" rx="3" fill="#fff6d2"/><rect x="1411" y="283" width="21" height="14" rx="3" fill="#fff6d2"/></g><g class="kule"><ellipse cx="722" cy="242.0" rx="215.0" ry="150.0" fill="url(#isik)"/><path d="M719.5 257.0L717.5 640h9.0L724.5 257.0z" fill="#0b1b12"/><rect x="684.0" y="227.0" width="76.0" height="32.0" rx="5" fill="#14271b"/><rect x="689" y="232" width="13" height="9" rx="3" fill="#fff6d2"/><rect x="689" y="245" width="13" height="9" rx="3" fill="#fff6d2"/><rect x="706" y="232" width="13" height="9" rx="3" fill="#fff6d2"/><rect x="706" y="245" width="13" height="9" rx="3" fill="#fff6d2"/><rect x="723" y="232" width="13" height="9" rx="3" fill="#fff6d2"/><rect x="723" y="245" width="13" height="9" rx="3" fill="#fff6d2"/><rect x="740" y="232" width="13" height="9" rx="3" fill="#fff6d2"/><rect x="740" y="245" width="13" height="9" rx="3" fill="#fff6d2"/></g>
+<path d="M0 470Q720 380 1440 470V560Q720 470 0 560z" fill="#0f241a"/><path d="M0 470Q720 380 1440 470V560Q720 470 0 560z" fill="url(#kalabalik)"/>
+<path d="M0 560Q720 470 1440 560V578Q720 488 0 578z" fill="#081510"/>
+<path d="M0 578Q720 488 1440 578V700Q720 596 0 700z" fill="#12291d"/><path d="M0 578Q720 488 1440 578V700Q720 596 0 700z" fill="url(#kalabalik)"/>
+<path d="M0 700Q720 596 1440 700V900H0z" fill="url(#cimen)"/>
+<g fill="#fff" opacity=".045"><path d="M300 640L-780 900h250L370 640z"/><path d="M440 640L-280 900h250L510 640z"/><path d="M580 640L220 900h250L650 640z"/><path d="M720 640L720 900h250L790 640z"/><path d="M860 640L1220 900h250L930 640z"/><path d="M1000 640L1720 900h250L1070 640z"/></g>
+<g fill="none" stroke="#fff" stroke-opacity=".32" stroke-width="3"><path d="M0 712Q720 608 1440 712"/><ellipse cx="720" cy="800" rx="290" ry="62"/><path d="M720 660V900"/></g>
+<rect width="1440" height="900" fill="url(#sol)"/><rect y="600" width="1440" height="302" fill="url(#alt)"/></svg>
+<div class="ic">
+<div><h1 class="buyuk">Koltuk artık senin.</h1>
+<p class="alt">Taktiği hoca kurar. Sen kasayı, kadroyu, kongreyi ve taraftarı yönetirsin. Koltukta ne kadar kalacağın kararlarına bağlı.</p>
+<a class="indir" href="https://play.google.com/store/apps/details?id=com.fseco.baskankoltugu&referrer=utm_source%3Dfsecogames.com%26utm_medium%3Dweb">Google Play’den indir</a>
+<p class="not">Android için ücretsiz. İnternetsiz oynanır.</p></div>
+<div>
+<dl class="gos" id="gos"></dl>
+<div class="masa"><div class="kimden" id="kimden">Tribün Lideri</div>
+<div class="dosya" id="dosya" aria-live="polite"><h2>Tribün söz istiyor</h2><p class="metin">Kale arkasının lideri kapına dayandı: “Başkan, bu sene şampiyonluk sözü ver, tribün de seni taşısın.”</p></div></div>
+</div></div>
+</section>
+
+<section class="oyun" id="oyun"><div class="ic">
+<div class="telefon sabit"><img id="ekran" src="ekran/tr-canli2.webp" alt="Devre arası ekranı: skor, soyunma odası seçenekleri ve maç anlatımı" width="390" height="844"></div>
+<div><h2 class="buyuk">Kulüpte bir sezon</h2>
+<div class="liste" id="liste"><div><h3><button type="button" aria-expanded="true" aria-controls="p0" data-i="0">Maçı locadan izle</button></h3>
+<div class="acik" id="p0"><p>Maç dakika dakika anlatılır. Devre arasında soyunma odasına inip takımla konuşursun.</p><img src="ekran/tr-canli2.webp" alt="Devre arası ekranı: skor, soyunma odası seçenekleri ve maç anlatımı" width="390" height="844" loading="lazy"></div></div>
+<div><h3><button type="button" aria-expanded="false" aria-controls="p1" data-i="1">Rakamlara bak</button></h3>
+<div class="acik" id="p1" hidden><p>Topla oynama, şut, isabetli pas, faul ve oyuncu notları maçta gerçekten olanlardan çıkar.</p><img src="ekran/tr-rapor.webp" alt="Maç sonu istatistikleri ve oyuncu notları" width="390" height="844" loading="lazy"></div></div>
+<div><h3><button type="button" aria-expanded="false" aria-controls="p2" data-i="2">Pazarlığa otur</button></h3>
+<div class="acik" id="p2" hidden><p>Oyuncu ne istediğini söyler. Maaşı, imza parasını ve süreyi masada sen belirlersin.</p><img src="ekran/tr-sozlesme.webp" alt="Sözleşme görüşmesi ekranı" width="390" height="844" loading="lazy"></div></div>
+<div><h3><button type="button" aria-expanded="false" aria-controls="p3" data-i="3">Şampiyonluğu kovala</button></h3>
+<div class="acik" id="p3" hidden><p>İki lig, ulusal kupa ve derbi haftası. Hedefi tutturamazsan kongre hesap sorar.</p><img src="ekran/tr-lig.webp" alt="Lig puan durumu" width="390" height="844" loading="lazy"></div></div>
+<div><h3><button type="button" aria-expanded="false" aria-controls="p4" data-i="4">Oyuncunu tanı</button></h3>
+<div class="acik" id="p4" hidden><p>Yetenek, potansiyel, moral ve form. Bitiriciliği yüksek forvet daha çok gol atar.</p><img src="ekran/tr-profil.webp" alt="Oyuncu profili ve yetenekleri" width="390" height="844" loading="lazy"></div></div>
+<div><h3><button type="button" aria-expanded="false" aria-controls="p5" data-i="5">Kasayı ayakta tut</button></h3>
+<div class="acik" id="p5" hidden><p>Sponsorlar, bilet fiyatları, tesisler ve krediler. Maaşlar her ay ödenir.</p><img src="ekran/tr-finans.webp" alt="Kulüp finans ekranı" width="390" height="844" loading="lazy"></div></div>
+</div></div>
+</div></section>
+
+<section class="takip" id="takip"><div class="ic">
+<a class="hesap" href="https://www.instagram.com/fsecogames" target="_blank" rel="noopener"><b>Instagram</b><span>@fsecogames</span></a>
+<div class="orta"><h2 class="buyuk">Bizi takip et</h2><p>Oyundan videolar ve kriz anları burada.</p></div>
+<a class="hesap sag" href="https://www.tiktok.com/@fsecogames" target="_blank" rel="noopener"><b>TikTok</b><span>@fsecogames</span></a>
+</div></section>
+
+<section class="sss" id="sss"><div class="ic"><h2 class="buyuk">Sık sorulanlar</h2><div>
+<details><summary>Oyun ücretsiz mi?</summary><p>Evet. Oyunda reklam var; ödüllü reklamları izleyip izlememek sana kalır. Tek seferlik paketle geçiş reklamlarını kaldırabilirsin.</p></details>
+<details><summary>İnternet gerekiyor mu?</summary><p>Hayır, oyun internetsiz oynanır. Yalnızca reklam ve satın alma için bağlantı gerekir.</p></details>
+<details><summary>Kayıtlarım nerede tutuluyor?</summary><p>Yalnızca telefonunda. Oyunu silersen kayıtların da silinir. Kayıt ekranındaki “Dosyaya aktar” ile yedek alabilirsin.</p></details>
+<details><summary>Taktiği ben mi kuruyorum?</summary><p>Hayır. Kadroyu ve taktiği teknik direktör belirler. Hocayı seçen de, gerekirse gönderen de sensin.</p></details>
+<details><summary>Kulüpler gerçek mi?</summary><p>Hayır. Oyundaki kulüpler ve kişiler kurgu.</p></details>
+<details><summary>Hangi dillerde oynanıyor?</summary><p>Türkçe ve İngilizce. Oyun telefonunun diliyle açılır, ayarlardan değiştirebilirsin.</p></details>
+<details><summary>iPhone sürümü gelecek mi?</summary><p>Şu an yalnızca Android’de. iPhone sürümü planlarımızda var.</p></details>
+<details><summary>Hata buldum, nereye yazayım?</summary><p><a href="mailto:contact.fseco@gmail.com">contact.fseco@gmail.com</a> adresine yaz. Ekran görüntüsü eklersen daha hızlı buluruz.</p></details>
+</div></div></section>
+</main>
+<footer><div class="ic"><span>© 2026 FSECO Games</span>
+<a href="gizlilik.html">Gizlilik politikası</a><a href="mailto:contact.fseco@gmail.com">contact.fseco@gmail.com</a>
+<small>Google Play, Google LLC’nin ticari markasıdır.</small></div></footer>
+<script>var V={"L": "tr", "g": {"k": "Kasa", "t": "Taraftar", "c": "Kongre", "m": "Medya", "o": "Moral"}, "cards": [{"who": "Tribün Lideri", "ti": "Tribün söz istiyor", "tx": "Kale arkasının lideri kapına dayandı: “Başkan, bu sene şampiyonluk sözü ver, tribün de seni taşısın.”", "o": [{"t": "Söz veriyorum!", "s": "Tribün coştu. Sezon sonunda bu söz hatırlanacak.", "e": {"t": 12, "m": 3}}, {"t": "Gerçekçi konuşalım", "s": "Akıllıca ama kimseyi heyecanlandırmadı.", "e": {"t": -4, "c": 2, "m": 3}}, {"t": "Sözü sahada oyuncular verir", "s": "Oyuncular bunu sevdi.", "e": {"t": -1, "o": 2}}]}, {"who": "Pazarlama", "ti": "Stadın adı satılık mı?", "tx": "Bir enerji şirketi stadın adına beş yıllık anlaşma öneriyor. Stat, kurucu başkanın adını taşıyor.", "o": [{"t": "Adı sat", "s": "Yeni tabelalar asıldı, eski üyeler küstü.", "e": {"k": 16, "t": -10, "c": -2}}, {"t": "Asla", "s": "Gelenek kazandı.", "e": {"t": 5, "c": -1}}, {"t": "İki isim yan yana olsun", "s": "Uzun ama orta yolcu bir isim.", "e": {"k": 9, "t": -4}}]}, {"who": "Güvenlik Amiri", "ti": "Taraftar protesto yürüyüşü", "tx": "Yüzlerce taraftar kulüp binasına doğru yürüyor. Pankartlarda senin adın var.", "o": [{"t": "Kapıda karşıla, dinle", "s": "Cesur bir adım. Tansiyon düştü.", "e": {"t": 6, "c": -2, "m": 2}}, {"t": "Güvenlik önlemi al", "s": "Görüntüler kötüydü.", "e": {"t": -6, "m": -3}}, {"t": "Yazılı açıklama yap", "s": "Kimse okumadı.", "e": {"t": -1}}]}], "son": {"who": "Masan boş", "ti": "İlk üç dosyayı kapattın", "tx": "Oyunda 140’tan fazla dosya var. Hangisinin ne zaman geleceğini takımın, kasan ve verdiğin sözler belirler."}, "sonraki": "Sıradaki dosyayı aç", "bastan": "Baştan dene", "indir": "Google Play’den indir", "play": "https://play.google.com/store/apps/details?id=com.fseco.baskankoltugu&referrer=utm_source%3Dfsecogames.com%26utm_medium%3Dweb", "shots": ["ekran/tr-canli2.webp", "ekran/tr-rapor.webp", "ekran/tr-sozlesme.webp", "ekran/tr-lig.webp", "ekran/tr-profil.webp", "ekran/tr-finans.webp"], "alts": ["Devre arası ekranı: skor, soyunma odası seçenekleri ve maç anlatımı", "Maç sonu istatistikleri ve oyuncu notları", "Sözleşme görüşmesi ekranı", "Lig puan durumu", "Oyuncu profili ve yetenekleri", "Kulüp finans ekranı"]};</script>
+<script src="site.js"></script>
+</body>
+</html>
