@@ -72,7 +72,7 @@ small{display:block;font-size:12.5px;margin-top:6px}
   var once=false;try{once=sessionStorage.getItem('gitti');sessionStorage.setItem('gitti','1')}catch(e){}
   var bekle=function(){$('yazi').textContent=en?'Didn’t open? Tap the button.':'Açılmadıysa düğmeye bas.'};
   if(once){bekle();return}
-  location.href=$(ios?'app':'play').href;
+  setTimeout(function(){location.href=$(ios?'app':'play').href},60);
   setTimeout(bekle,2600);
 })();
 </script>
