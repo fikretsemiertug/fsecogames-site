@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Başkan Koltuğu’nu indir</title>
+<meta name="description" content="Futbol kulübünün başkanı ol. App Store ve Google Play’de ücretsiz.">
+<meta name="theme-color" content="#07140d">
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://fsecogames.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="FSECO Games">
+<meta property="og:title" content="Başkan Koltuğu’nu ücretsiz indir">
+<meta property="og:description" content="iPhone’dan App Store’u, Android’den Google Play’i açar.">
+<meta property="og:url" content="https://fsecogames.com/indir/">
+<meta property="og:image" content="https://fsecogames.com/kapak-tr.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/icon.png"><link rel="apple-touch-icon" href="/icon.png">
+<style>
+@font-face{font-family:Anton;src:url(/font/anton.woff2) format("woff2");font-display:swap}
+@font-face{font-family:"DM Sans";src:url(/font/dmsans.woff2) format("woff2");font-weight:100 1000;font-display:swap}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;min-height:100vh;min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:28px 20px 24px;background:#07140d radial-gradient(120% 70% at 50% 0,#17482e 0,#0d2115 46%,#07140d 100%) no-repeat;color:#dfe9e1;font:400 17px/1.55 "DM Sans",system-ui,sans-serif;text-align:center}
+main{width:min(400px,100%)}
+img{display:block;width:min(230px,58vw);height:auto;margin:0 auto 10px}
+h1{margin:0;font:400 clamp(44px,13vw,58px)/1.1 Anton,Impact,sans-serif;color:#f2c14e;text-transform:uppercase}
+p{margin:8px 0 24px;color:#dfe9e1}
+.d{display:grid;gap:12px}
+.d a{display:block;padding:18px 24px;border-radius:10px;font-weight:700;font-size:19px;line-height:1.2;text-decoration:none;background:#f2c14e;color:#241a02}
+.d a:hover{background:#ffd873}
+.ios .play,.android .app{background:transparent;color:#f6eed9;box-shadow:inset 0 0 0 1.5px rgba(246,238,217,.4)}
+.ios .play,.android .app{font-weight:500;font-size:17px;padding:14px 24px}
+.android .app{order:2}
+a:focus-visible{outline:3px solid #f6eed9;outline-offset:3px}
+footer{margin-top:28px;font-size:14px;color:#9db5a5}
+footer a{color:inherit}
+small{display:block;font-size:12.5px;margin-top:6px}
+</style>
+</head>
+<body>
+<main>
+<img src="abi.webp" alt="" width="640" height="874">
+<h1 id="ad">Başkan Koltuğu</h1>
+<p id="yazi">iPhone ve Android’de ücretsiz.</p>
+<div class="d">
+<a class="app" id="app" href="https://apps.apple.com/app/id6851713408">App Store’dan indir</a>
+<a class="play" id="play" href="https://play.google.com/store/apps/details?id=com.fseco.baskankoltugu&amp;referrer=utm_source%3Dfsecogames.com%26utm_medium%3Dindir">Google Play’den indir</a>
+</div>
+</main>
+<footer><a href="/" id="site">fsecogames.com</a><small id="marka">App Store, Apple Inc.’in; Google Play, Google LLC’nin ticari markasıdır.</small></footer>
+<script>
+(function(){
+  var u=navigator.userAgent||'',$=function(i){return document.getElementById(i)};
+  var bot=/bot|crawl|spider|preview|facebookexternalhit|whatsapp|telegram/i.test(u);
+  var android=/Android/i.test(u);
+  var ios=!android&&(/iPhone|iPad|iPod/i.test(u)||(/Macintosh/.test(u)&&navigator.maxTouchPoints>1));
+  // nereden gelindi: /indir/?ig  ?tt  ?yt  (Play Console'da kaynak olarak görünür)
+  var k={ig:'instagram',tt:'tiktok',yt:'youtube'}[location.search.replace(/^\?/,'').split(/[&=]/)[0]];
+  if(k)$('play').href='https://play.google.com/store/apps/details?id=com.fseco.baskankoltugu&referrer='+encodeURIComponent('utm_source='+k+'&utm_medium=profil');
+  var en=!/^tr/i.test(navigator.language||'tr');
+  if(en){
+    document.documentElement.lang='en';document.title="Download Chairman's Seat";
+    $('ad').textContent='Chairman’s Seat';$('yazi').textContent='Free on iPhone and Android.';
+    $('app').textContent='Download on the App Store';$('play').textContent='Get it on Google Play';$('site').href='/en.html';
+    $('marka').textContent='App Store is a trademark of Apple Inc. Google Play is a trademark of Google LLC.';
+  }
+  document.documentElement.className=ios?'ios':android?'android':'iki';
+  if(bot||!(ios||android))return;
+  $('yazi').textContent=en?(ios?'Opening the App Store…':'Opening Google Play…'):(ios?'App Store açılıyor…':'Google Play açılıyor…');
+  // geri dönünce tekrar yönlendirme yapma
+  var once=false;try{once=sessionStorage.getItem('gitti');sessionStorage.setItem('gitti','1')}catch(e){}
+  var bekle=function(){$('yazi').textContent=en?'Didn’t open? Tap the button.':'Açılmadıysa düğmeye bas.'};
+  if(once){bekle();return}
+  setTimeout(function(){location.href=$(ios?'app':'play').href},350);
+  setTimeout(bekle,2600);
+})();
+</script>
+</body>
+</html>
