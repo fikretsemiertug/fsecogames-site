@@ -28,8 +28,9 @@ function karar(o){
   r.appendChild(b);d.appendChild(r);goster();b.focus({preventScroll:true});
 }
 function son(){
-  var d=dosya(V.son),r=el('div','sonuc'),a=el('a','ileri',V.indir),b=el('button','bastan',V.bastan);
-  a.href=V.play;b.type='button';b.onclick=basla;r.appendChild(a);r.appendChild(b);d.appendChild(r);a.focus({preventScroll:true});
+  var d=dosya(V.son),r=el('div','sonuc'),u=el('div','ikili'),a=el('a','ileri ios',V.elma),p=el('a','ileri play',V.indir),b=el('button','bastan',V.bastan);
+  a.href=V.apple;p.href=V.play;b.type='button';b.onclick=basla;u.appendChild(a);u.appendChild(p);r.appendChild(u);r.appendChild(b);d.appendChild(r);
+  (document.documentElement.className==='android'?p:a).focus({preventScroll:true});
 }
 function basla(e){S={k:29.1,t:55,c:56,m:45};goster();ac(0,!!e)}
 basla();
