@@ -44,7 +44,7 @@ small{display:block;font-size:12.5px;margin-top:6px}
 <h1 id="ad">Başkan Koltuğu</h1>
 <p id="yazi">iPhone ve Android’de ücretsiz.</p>
 <div class="d">
-<a class="app" id="app" href="https://apps.apple.com/app/id6851713408">App Store’dan indir</a>
+<a class="app" id="app" href="https://apps.apple.com/app/apple-store/id6851713408?pt=130068121&amp;ct=indir&amp;mt=8">App Store’dan indir</a>
 <a class="play" id="play" href="https://play.google.com/store/apps/details?id=com.fseco.baskankoltugu&amp;referrer=utm_source%3Dfsecogames.com%26utm_medium%3Dindir">Google Play’den indir</a>
 </div>
 </main>
@@ -56,8 +56,11 @@ small{display:block;font-size:12.5px;margin-top:6px}
   var android=/Android/i.test(u);
   var ios=!android&&(/iPhone|iPad|iPod/i.test(u)||(/Macintosh/.test(u)&&navigator.maxTouchPoints>1));
   // nereden gelindi: /indir/ig  /indir/tt  /indir/yt (ya da /indir/?ig)  (Play Console'da kaynak olarak görünür)
-  var k={ig:'instagram',tt:'tiktok',yt:'youtube'}[location.search.replace(/^\?/,'').split(/[&=]/)[0]||location.pathname.split('/').filter(Boolean)[1]];
+  var K={ig:'instagram',tt:'tiktok',yt:'youtube'},k=K[location.search.replace(/^\?/,'').split(/[&=]/)[0]]||K[location.pathname.split('/').filter(Boolean)[1]];
   if(k)$('play').href='https://play.google.com/store/apps/details?id=com.fseco.baskankoltugu&referrer='+encodeURIComponent('utm_source='+k+'&utm_medium=profil');
+  // App Store Connect > Analytics > Campaigns: profil linkleri, TikTok reklamı, digerleri
+  var ct=k?k+'_profil':/[?&]ttclid=/.test(location.search)||/musical_ly|Bytedance|TikTok/i.test(u)?'tiktok_reklam':'indir';
+  $('app').href='https://apps.apple.com/app/apple-store/id6851713408?pt=130068121&ct='+ct+'&mt=8';
   var en=!/^tr/i.test(navigator.language||'tr');
   if(en){
     document.documentElement.lang='en';document.title="Download Chairman's Seat";
