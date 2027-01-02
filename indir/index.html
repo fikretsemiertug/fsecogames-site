@@ -44,8 +44,8 @@ small{display:block;font-size:12.5px;margin-top:6px}
 <h1 id="ad">Başkan Koltuğu</h1>
 <p id="yazi">iPhone ve Android’de ücretsiz.</p>
 <div class="d">
-<a class="app" id="app" href="https://apps.apple.com/app/apple-store/id6851713408?pt=130068121&amp;ct=indir&amp;mt=8">App Store’dan indir</a>
-<a class="play" id="play" href="https://play.google.com/store/apps/details?id=com.fseco.baskankoltugu&amp;referrer=utm_source%3Dfsecogames.com%26utm_medium%3Dindir">Google Play’den indir</a>
+<a class="app" data-simple-event="dugme_app_store" id="app" href="https://apps.apple.com/app/apple-store/id6851713408?pt=130068121&amp;ct=indir&amp;mt=8">App Store’dan indir</a>
+<a class="play" data-simple-event="dugme_google_play" id="play" href="https://play.google.com/store/apps/details?id=com.fseco.baskankoltugu&amp;referrer=utm_source%3Dfsecogames.com%26utm_medium%3Dindir">Google Play’den indir</a>
 </div>
 </main>
 <footer><a href="/" id="site">fsecogames.com</a><small id="marka">App Store, Apple Inc.’in; Google Play, Google LLC’nin ticari markasıdır.</small></footer>
@@ -61,6 +61,13 @@ small{display:block;font-size:12.5px;margin-top:6px}
   // App Store Connect > Analytics > Campaigns: profil linkleri, TikTok reklamı, digerleri
   var ct=k?k+'_profil':/[?&]ttclid=/.test(location.search)||/musical_ly|Bytedance|TikTok/i.test(u)?'tiktok_reklam':'indir';
   $('app').href='https://apps.apple.com/app/apple-store/id6851713408?pt=130068121&ct='+ct+'&mt=8';
+  // ziyaret sayaci (Simple Analytics, cerezsiz): kaynak adi App Store kampanya adiyla ayni
+  if(!bot){
+    window.sa_event=window.sa_event||function(){(sa_event.q=sa_event.q||[]).push([].slice.call(arguments))};
+    sa_event('kaynak_'+(ct==='indir'?'diger':ct));
+    var say=function(){if(window.sa_event_loaded)return;var s=document.createElement('script');s.async=true;s.src='https://scripts.simpleanalyticscdn.com/latest.js';document.head.appendChild(s)};
+    say();setTimeout(say,1500); // magaza acilirken yarida kalirsa bir kez daha dene
+  }
   var en=!/^tr/i.test(navigator.language||'tr');
   if(en){
     document.documentElement.lang='en';document.title="Download Chairman's Seat";
